@@ -1,0 +1,2042 @@
+Labrador
+Kucing rumahan
+Warna bulu beragam
+Periksa pembayaran tertunda sebelum menjual
+Pembelian diblokir. Cek homestead.log sebelum mencoba lagi.
+Gratis. Saldo dan kredit rumah tetap.
+Lunas dengan kredit Homestead.
+Saldo rekening kurang {}.
+Pembayaran diterima. Cek kepemilikan sebelum mencoba lagi.
+Cek saldo. Lihat panduan pembelian terhenti.
+Parkir di jalan masuk untuk menyimpan mobil di sini.
+Dekati pintu untuk masuk rumah baru.
+Simpan game secara manual agar progres tersimpan.
+Tempat duduk
+Kursi tamu
+Tinggal di sini
+Tak seorang pun
+Di rumah saat bebas dari misi cerita.
+Kembali
+Tahan {} untuk membuka Homestead
+{} untuk membuka Homestead
+Gagal menyimpan. {}
+Kunjungi rumah saat jelajah bebas untuk menemui peliharaan.
+Tersimpan di profil ini.
+Gagal menyimpan. Kembali dan periksa rumah serta profil.
+Detail berubah atau tak tersedia. Periksa lagi.
+Nama harus memuat huruf atau angka.
+Pengaturan     🇮🇩 by amarig
+PAKAIAN
+Pakaian
+Ekonomi
+Properti
+Parkir
+Gaya hidup
+Tombol Homestead
+Pintasan stik
+Pindah cepat
+Mulai di rumah
+Setelah game dimuat, pindah ke pintu rumah ini.
+Pengali harga
+Isi 0 sampai 100, tiap langkah 0,1. Angka 0 membuat semua rumah gratis.
+Kredit penjualan
+Isi 0 sampai 1, langkah 0,05. Dihitung dari harga yang dibayar.
+Pilih rumah untuk melihat harganya.
+Properti
+Harga tetap
+Ketik nominal dolar atau gunakan panah. Harga tetap menggantikan pengali.
+Besar langkah
+Pilih besarnya perubahan tiap tekanan panah.
+Gunakan pengali
+Hapus harga tetap rumah ini.
+Jarak masuk
+Jarak untuk mengedit dari luar lahan.
+Papan dijual
+Tampilkan papan dan petunjuk pembelian di dunia game.
+Rumahmu: {}
+Garasimu: {}
+Tampilkan properti yang dijual dan milikmu.
+Parkir otomatis
+Ingat kendaraan yang ditinggal di petak parkir.
+Kembalikan kendaraan
+Kembalikan kendaraan yang memenuhi syarat ke tempatnya.
+Garis parkir
+Tandai petak parkir saat berkendara di rumah.
+Pemberitahuan rutin
+Tampilkan kabar rumah. Peringatan pembayaran dan penyimpanan tetap aktif.
+Kunjungan peliharaan
+Tampilkan hewan adopsi di rumah. Status adopsi tetap.
+Tampilkan interaksi di ranjang yang didukung.
+Tidur
+Gunakan Studio Pakaian di rumah. Matikan untuk lemari biasa.
+Tampilkan interaksi di lemari dan cermin yang didukung.
+Mati
+Aktif
+Tidak ada penawaran
+Otomatis
+Gunakan angka dengan maksimal dua desimal.
+Maksimal dua desimal.
+Masukkan angka.
+Batas tercapai.
+Pilih huruf atau angka.
+Harga di luar batas.
+Tak tersedia
+Kredit {}
+Tidak dijual
+Gratis
+Milikmu
+Dijual
+Termurah
+Termahal
+Nama A–Z
+Data kepemilikan tak tersedia.
+Pembelian pertamamu akan muncul di sini.
+Belum ada rumah yang dijual.
+Kendaraan
+Ambil kunci
+Beli rumah
+Memproses…
+Sudah dibayar. Pulihkan kepemilikan tanpa biaya tambahan.
+Belum bisa membeli. Kembali ke jelajah bebas dan coba lagi.
+Gratis. Uang dan kredit rumah tetap.
+Saldo rekening kurang {}.
+Lunasi dengan kredit Homestead.
+Bayar dari rekening karakter aktif.
+Sudah lunas. Tidak ditagih lagi.
+Harga
+{} tambahan · {} perubahan
+Terkunci
+Terbuka
+Perubahan belum tersimpan
+Anjing
+Kucing
+Peliharaan
+Data peliharaan tak tersedia
+Adopsi hewan
+Ganti nama
+Pindah ke sini
+Ganti nama peliharaan
+Beri nama peliharaan
+Ketik maksimal 16 karakter atau gunakan ← → untuk saran.
+Adopsi
+Simpan nama
+Rumah
+Lepaskan
+Lepaskan {}?
+Peliharaanmu mendapat keluarga baru. Kamu bisa mengadopsi lagi.
+{} mendapat keluarga baru.
+Batal
+Berdiri di tanah padat untuk berpindah.
+Turun dari kendaraan saat jelajah bebas untuk berpindah.
+Selesaikan kegiatan ini dulu.
+Karakter atau rumah berubah.
+Pindah dibatalkan. Coba lagi saat jelajah bebas.
+Karakter berubah.
+Permainan terhenti.
+Semua
+Tidur sampai ‹ {} › ({} jam)
+Studio Pakaian
+Periksa lemari
+Studio Pakaian tak tersedia lagi
+Pakaian milikmu
+Batalkan pemuatan
+Atasan {}   Topi {}   Kacamata {}
+Tersimpan
+Tujuan ditandai
+Rute tak tersedia
+Ikon peta
+Dilarang parkir
+Sekitar
+Tandai di peta
+Selesaikan kegiatan ini dulu
+Kembali ke jelajah bebas
+Berjalan kaki di jelajah bebas
+Tunggu ruangan dimuat
+Folder penyimpanan tata letak tidak ditemukan
+File tata letak sedang dipakai. Tutup game lain dan coba lagi.
+Homestead tidak bisa memakai file tata letak. Cek homestead.log.
+File tata letak rusak. File tetap disimpan. Cek homestead.log.
+File tata letak dari versi baru. Perbarui Homestead.
+File tata letak hilang. Cek homestead.log.
+Sedang diedit
+Tidak ada perabot yang bisa diedit
+Belum memilih rumah
+Keluar dari rumah
+Keluar dari properti
+Pemilik atau ruangan berubah
+Keluar dulu untuk menjual
+{} ditambahkan ke kredit Homestead.
+Mencoba lagi otomatis. Jangan tutup game.
+Perubahan tersimpan di perangkat ini.
+Pembersihan data peliharaan tertunda. Coba lagi saat aman.
+Menu
+Meja
+Ranjang
+Penyimpanan
+Penerangan
+Dekorasi
+Seni
+Tanaman
+Dapur
+Kamar mandi
+Elektronik
+Permainan
+Kebugaran
+Luar ruangan
+Kursor dilepas
+Game tidak aktif
+Jendela kursor tidak ada
+Tanpa transparansi
+Gagal mengaktifkan kursor
+Antrean input penuh
+Urungkan
+Ulangi
+Selesai
+Tambah perabot
+Barang saya
+Sembunyikan rak
+Letakkan
++ Tambah perabot
+Hapus
+Jual rumah
+Cari perabot
+Tidak ada hasil. Coba kategori lain atau hapus pencarian.
+Perabot yang kamu tambahkan di ruangan ini muncul di sini.
+Katalog perabot tidak ditemukan. Periksa instalasi.
+Pilih barang untuk menandainya di ruangan
+A pratinjau · LB RB lainnya · B kembali
+Klik gaya untuk pratinjau · Gulir untuk lainnya · Esc kembali
+X semua gaya · A pratinjau · LB RB lainnya · B kembali
+Klik barang untuk pratinjau, nomornya untuk semua gaya · ← → gaya lain · Gulir untuk lainnya
+{} · {} gaya
+Menyimpan…
+Belum tersimpan
+Varian {} / {}
+Klik lantai untuk meletakkan
+Tekan A untuk meletakkan
+Menyiapkan pratinjau...
+DIPILIH
+TERLIHAT
+PERABOT
+Pilih barang
+Jual rumah ini?
+Pulihkan tata letak awal?
+Terima kredit Homestead sebesar {}.
+Tata letak dan akses semula akan kembali.
+Penjualan permanen. Atur ulang peliharaan dan mobil yang diparkir.
+Batalkan 1 perubahan perabot di rumah ini.
+Batalkan semua {} perubahan perabot di rumah ini.
+Barang tambahan hilang. Barang yang dihapus kembali.
+Pemulihan permanen dan menghapus riwayat perubahan.
+Bawaan
+Berlaku untuk gerbang dan garasi otomatis rumah ini.
+Tidak ada penopang
+Di permukaan
+Pastikan barang di dalam ruangan ini
+Lihat tanah di lahanmu
+Letakkan barang di lahanmu
+Jauhkan barang dari pintu
+Jangan letakkan di petak parkir
+Tidak ada perubahan untuk dipulihkan
+Tunggu tata letak tersimpan
+Tata letak awal dipulihkan.
+Arahkan ke lantai di dalam rumah
+Tinggi {} cm
+Perabot sedang dipakai
+Tidak bisa di sini. Cari tempat kosong.
+Tunggu penempatan selesai
+Gagal menyimpan. Mencoba lagi. Jangan tutup game.
+Lihat lantai di dalam rumah
+Barang masih dimuat. Coba lagi.
+Berdiri di lantai untuk meletakkan perabot
+ID objek tidak tersedia
+Arahkan ke dalam rumah
+Tunggu pratinjau
+Menunggu perabot
+Pilih tempat di atas lantai
+Beri jarak dari orang, pintu dan barang
+Objek belum terlihat
+Beberapa barang gagal dipulihkan. Coba lagi.
+Game belum mengonfirmasi salinan
+Mulai ulang sebelum memindahkan barang ini
+Desain ini tak tersedia
+Perabot berubah
+Barang lain terlalu dekat
+Perabot tidak lagi dimuat
+Pratinjau hilang
+Pratinjau berubah
+Tidak bisa mencapai pintu. Kembali ke titik awal.
+Beli {}, {}
+Garasi
+Dijual: {}, {}
+Dijual: {}
+PROPERTI DIBELI
+PROPERTI TERJUAL
+TATA LETAK TERSIMPAN
+PELIHARAAN TERSIMPAN
+TATA LETAK BELUM TERSIMPAN
+SIMPAN MANUAL
+DANA TIDAK CUKUP
+PEMBAYARAN BELUM PASTI
+KEPEMILIKAN BELUM PASTI
+Kendaraan tersimpan di petak ini.
+Petak khusus kendaraan pribadimu.
+Kapal tersimpan di dermaga dan tetap di sini saat kamu kembali.
+Ada kapalmu yang lain di sini. Tambatkan di tempat kosong.
+Kapalmu hilang dan tidak akan kembali ke dermaga.
+Berhenti di samping dermaga lalu turun untuk menyimpan kapal.
+Di dermaga
+Di luar dermaga
+Kapal
+Kapal terdaftar
+Panggil ke sini
+Ganti dermaga
+Pilih dermaga
+Turun dari kapal dulu.
+Homestead membuatnya lagi di sini lengkap dengan komponennya saat kamu mendekat.
+Homestead tidak lagi mengembalikannya dan namanya hilang.
+Homestead tidak lagi mengembalikannya.
+Kapal tetap di tempatnya.
+Jika penuh, pindahkan salah satu kapalmu.
+Kapal datang ke perairan dalam dan terbuka di dekatmu.
+Kapal datang saat menu ditutup
+Kapal mendapat tempat di dermaga saat kamu mendekat.
+Tetap di tempat kamu meninggalkannya.
+Tetap di tempat terakhir.
+Menunggu di dermaga
+Dermaganya menjadi {}.
+Disimpan gratis
+Tinggalkan di mana saja sampai kamu ambil atau kirim pulang.
+Jika jauh dari dermaga, kapal kembali sendiri.
+Tambatkan kapal di dermagamu dulu.
+Beri nama kapal
+Tidak ada perairan dalam dan terbuka di dekatmu. Dekati pantai atau dermaga lalu coba lagi.
+Tidak disimpan lagi
+Dalam perjalanan
+Di air
+Pulihkan agar kapal kembali menunggu di dermaga.
+Daftar
+Daftarkan agar bisa ditinggal di mana saja, dipanggil dan dipulihkan jika rusak.
+Kapal terdaftar
+Kirim ke dermaga
+Dikirim ke dermaga
+Berhenti di dermagamu dan turun untuk menyimpan kapal.
+Berhenti menyimpan
+Kapal ada di depanmu. Menjauh atau berbalik dulu.
+Kapal belum bisa diubah. Coba lagi.
+Biaya {}.
+Gratis.
+Pendaftaran ulang dikenai biaya lagi.
+Pengembalian kendaraan mati, kapal tidak kembali sendiri.
+Bersamamu
+Hancur
+Bisa diberi nama, dipanggil dan dipulihkan setelah hancur.
+Kapalmu sudah dekat.
+Kapalmu: {}
+Kendaraan tidak terverifikasi. Parkir tetap.
+Kendaraan pribadimu kembali ke petaknya.
+Ambil {} gratis
+Beli {}, kredit rumah {}
+Pengaturan tidak valid
+Pengaturan berubah di penyimpanan. Mulai ulang untuk memuat.
+Gagal menyimpan pengaturan: {}
+Buka lagi Pengaturan lalu coba lagi.
+U
+TL
+T
+TG
+S
+BD
+B
+BL
+Garasi pribadi dengan penyimpanan dan pengiriman bawaan game.
+Homestead menyimpan mobil di sini. Tanpa registrasi tambahan atau pengiriman.
+Lihat dan tata garasi game. Tata letak tetap tersimpan saat mati.
+Beli garasi
+Beberapa properti cocok dengan lokasi ini
+Hanya rumah yang bisa dijual di sini
+Garasi
+Berdiri di properti milikmu atau dekat pintu rumah
+Buka pintu geser
+Tutup pintu geser
+Buka brankas
+BRANKAS
+Periksa setoran ${}
+Periksa penarikan ${}
+Konfirmasi setoran ${}
+Konfirmasi penarikan ${}
+Periksa uang di game
+Transfer brankas ditunda sampai mulai ulang.
+Brankas tak tersedia
+Dompet dan simpanan Keys tak bisa diperiksa.
+Tidak ada yang bisa dipindah
+Dompet dan simpanan Keys kosong.
+Transfer dibatalkan
+Periksa saldo lalu buka lagi brankas.
+Pemindahan belum pasti. Mulai ulang sebelum memakai brankas.
+Uang dipindahkan
+Dompet ${}   Simpanan Keys ${}
+Atas setor (${})   Bawah tarik (${})
+Buka kulkas
+Bir
+Air
+Minuman protein
+Letakkan barang di tangan dulu.
+Saat ini tak tersedia.
+Gagal mengambil. Mundur lalu coba lagi.
+Isi kulkas
+Sudah habis.
+Tidak muat lagi.
+Belanjaan
+Belanjaanmu ada di kulkas.
+Belanjaan yang belum tiba: {}
+Cek saldo. Belanjaan tidak bertambah.
+Pesanan gagal. Tidak ada biaya.
+Apel
+Roti lapis
+Hot dog
+Empanada
+Donat
+Keripik
+Cokelat batang
+Batang protein
+Soda
+Minuman energi
+Smoothie
+Anggur merah
+Kulkas
+Kulkas minuman
+Brankas uang
+Mesin kopi
+Wastafel
+Kettlebell (35 lb)
+Treadmill
+Lampu
+Eksperimental. Lampu menyala malam hari. Bisa berkedip saat rumah dimuat.
+Kontrol lampu
+Tampilkan interaksi lampu dan sakelar. Saat mati, penerangan malam tetap ada.
+LAMPU
+Menyala malam hari
+Selalu menyala
+Selalu mati
+Menyala sore hari dan mati pagi hari.
+Menyala siang malam.
+Mati siang malam.
+Nyalakan lampu
+Matikan lampu
+Lampu ruangan menyala siang malam.
+Lampu ruangan mati siang malam.
+Kuda
+Sapi
+Kambing
+Domba
+Babi
+Ayam betina
+Merak
+Tinggal di halaman
+Hewanmu berkeliaran di halaman saat kamu berjalan di dekatnya.
+Dalam ruangan
+Tinggal di sini
+Berdiri di halaman rumah ini lalu pilih Tinggal di sini.
+Halaman
+Hewanmu kini tinggal di sini.
+Hewan tinggal di titik tempatmu berdiri di halaman ini.
+Bangku beban
+Sepeda statis
+Mesin latihan dada
+Mesin tarik punggung
+Mesin ekstensi kaki
+Tekan {} lalu periksa pembayaran di halaman properti.
+Periksa pembayaran
+Pembayaran terakhir belum pasti. Periksa sebelum membeli.
+Tidak, hapus
+Ya, ambil kunci
+Pilih Tidak hanya jika uang masih di rekening. Membeli lagi akan ditagih penuh.
+Catatan pembayaran dihapus. Properti bisa dibeli lagi.
+Selesaikan pembelian tertunda di halaman properti sebelum mengubah harga.
+Cek kepemilikan dan pembayaran sebelum mencoba lagi.
+Harga perabot
+Bayar perabot tambahan dari rekening. Urungkan untuk pengembalian dana.
+Pengali harga perabot
+Isi 0 sampai 100, langkah 0,1. Angka 0 menggratiskan perabot.
+Tagihan {}
+PERABOT LUNAS
+BIAYA LUNAS
+{} dibayar dari rekening.
+Rekening tak tersedia. Coba lagi.
+Radio
+Stereo
+Radio portabel
+Mesin musik
+Pengeras suara
+Speaker portabel
+Termasuk perbaikan akibat kebakaran. Disarankan mulai Bab 3.
+Hapus bersama ({})
+Pancuran
+Keranjang mandi
+Mandi
+Gunakan cermin
+TV
+Nyalakan TV
+Kendaraan pribadi
+Disita
+Penyimpanan game
+Dipesan
+Kendaraan tersimpan
+Belum ada kendaraan tersimpan
+Belum ditentukan
+Kendaraan tersimpan
+Pindah
+Tukar petak
+Konfirmasi
+Kendaraan dipakai
+Petak terhalang
+Tak ada petak yang cocok
+Cek parkir sebelum menjual
+Pulihkan
+Mesin {}% · Bodi {}% · Tangki {}%
+Bengkel terakhir
+Tambah kendaraan terdaftar
+Setiap petak parkir rumah menambah satu slot pendaftaran.
+Level Wheelman
+Beberapa alat garasi terbuka sesuai level Wheelman. Matikan agar semua bisa dibeli.
+Koleksi kendaraan besar
+Daftarkan hingga 200. Tanpa Homestead hanya 40 yang disimpan.
+Saya setuju
+Jika Homestead dihapus atau berhenti bekerja, kendaraan di atas 40 dihapus permanen. Tekan lagi untuk setuju.
+Lemari alat beroda
+Meja kerja
+Dongkrak hidrolik
+Periksa kendaraan
+Parkir kendaraan pribadi di petak terdekat.
+Lolos dari polisi dulu.
+Pemulihan roda
+Tekan lagi untuk membayar {}
+Lunas, siap dipasang
+Tidak ada yang perlu dipulihkan
+Pilih lagi di alat yang sama. Pekerjaan yang sudah dibayar tidak ditagih lagi.
+Paket roda
+Paket lain terpasang
+Terpasang
+Peningkatan mesin
+Transmisi
+Dorongan
+Derek mesin
+Mesin ganti ban
+Lift kendaraan
+Penyeimbang roda
+Rak ban
+Pelek
+Pemulihan
+Pemulihan mesin
+Pemulihan interior
+Pulih
+Kendaraan berikutnya
+Putar
+Beli
+Pasang
+Memasang…
+Tidak ada untuk kendaraan ini
+Lunas
+Bisa dipulihkan
+Belum dimiliki
+Peningkatan
+Peralatan untuk menambah layanan rumah
+Pemulihan mesin, interior dan roda
+Dorongan nitro
+Paket roda, ban dan tinggi suspensi
+Tahap mesin dan transmisi
+Kunci rumah
+Pindah antarrumah, titik mulai
+Pilih
+Tutup
+Mobil: {}
+Pergi ke sana
+Kamu di sini
+Titik awalmu
+Mulai di sini
+Hapus titik awal
+Kamu mulai di sini
+Mulai di lokasi penyimpanan terakhir
+Mulai di {}
+Taruh kunci rumah di rumah lain untuk pergi ke sana.
+Belum ada kunci rumah: {}
+Lokasi perampokan, geng pergi setelah dibeli
+Kap mesin
+Spoiler
+Bumper depan
+Bumper belakang
+Atap
+Knalpot
+Lis
+Spion
+Warna
+Lapisan cat
+Pemulihan bodi
+Panel, lis dan pemulihan bodi
+Warna dan lapisan cat
+Troli las
+Penyemprot pasir
+Troli cat semprot
+Kompresor udara
+Meja cat
+Duduk
+Berbaring
+Bangun duduk
+Menari
+Merokok
+Tarian lain
+Bicara
+Mobil di petaknya sendiri tetap di sana.
+Mobil aktif
+Kembali sendiri dalam beberapa detik. Jika tidak, pesan lewat ScooterBros.
+Kini mobil aktif
+Jadikan mobil aktif
+Kirim ke petaknya
+Dikirim ke petaknya
+Kosongkan petak
+Petak tersedia untuk mobil lain.
+Mobil tetap milikmu.
+Homestead tidak lagi mengembalikan mobil ini.
+Petak dikosongkan
+Mobil ada di depanmu. Menjauh atau berbalik dulu.
+Mobil belum bisa diubah. Coba lagi.
+Ini mobil aktif, terakhir dikendarai atau dipesan. Saat memuat simpanan, mobil muncul di dekatmu atau di petaknya.
+Ada kendaraan lain di petaknya. Pindahkan dulu.
+Parkir otomatis mati. Aktifkan di Pengaturan agar petak bisa menerima mobil baru.
+Pilih petak baru
+Pilih petak baru agar mobil kembali ke sana.
+Keluarkan lewat ScooterBros. Game mungkin mengenakan biaya.
+Homestead membuatnya lagi lengkap dengan komponen saat kamu mendekat. Pelat, kerusakan dan isi bagasi tidak disimpan.
+Tempat sitaan
+Di garasi
+Di petaknya
+Kembali saat petak kosong.
+Petak lama di {} sudah tidak ada.
+Petak di {} tetap dipesan.
+Petak kosong dan dicadangkan untuknya.
+Disimpan oleh game
+Tinggalkan mobil dan dekati petaknya. Mobil kembali saat petak kosong.
+Butuh petak
+Tidak ada petak
+Tidak ditemukan
+Di luar petaknya
+Di jalan atau di ScooterBros
+Pesan lewat ScooterBros atau kendarai kembali.
+Di luar
+Parkir di petak kosong untuk menyimpannya di sana.
+Daftarkan di toko kendaraan agar disimpan game.
+Terdaftar
+Disimpan oleh Homestead
+ScooterBros mengantar satu mobil sekali jalan. Mobil sebelumnya bisa dikirim ke garasi. Pesan lagi jika perlu.
+Mobil belum tercantum di game. Petaknya tetap dicadangkan.
+Mobil edisi khusus disimpan game. Cari di ScooterBros.
+Game menyimpannya secara terpisah. Mungkin tidak muncul di ScooterBros.
+Game menyimpannya dan petak ini tetap dicadangkan.
+Game menyimpannya di garasi ini. Datangi atau pesan lewat ScooterBros.
+Untuk memindahkan, parkir di petak kosong lain.
+Aktifkan Kembalikan kendaraan agar mobil tetap di petaknya.
+Pengembalian kendaraan mati, mobil tidak kembali sendiri.
+Sebelumnya di {}
+Saat ScooterBros membawa mobil lain, mobil ini bisa dikirim ke garasi.
+Kamu mengendarainya keluar atau meminta pengiriman.
+Tempat itu dijual atau petaknya berubah.
+Data mobil belum bisa dibaca.
+Menunggu di petaknya
+Mobil di garasi atau sitaan tidak datang sendiri. Ambil langsung atau lewat ScooterBros lalu parkir di petak baru.
+Mobil muncul di petak baru saat kamu mendekat dan petaknya kosong.
+Kendarai kembali ke petaknya.
+Mobil masih di luar. Tinggalkan jauh lalu pilih petak baru di sini.
+Petak baru ditetapkan
+Di jalan
+Atau tinggalkan lebih dari 400 m dan kembali dengan mobil lain. Mobil akan kembali sendiri.
+Bagikan tata letak
+Beri nama
+File hanya berisi perabot, tanpa data pribadi atau simpanan game.
+Buat file
+Gagal menulis file. Cek homestead.log.
+Terlalu banyak perubahan untuk dibagikan: {} dari maksimal {}
+File disalin. Tekan Ctrl + V di postinganmu.
+Disimpan di {}
+Impor tata letak
+Dari Unduhan, folder rumah bersama atau file yang disalin.
+Disalin
+Unduhan
+Folder rumah bersama
+Mencari rumah bersama…
+Rumah bersama tidak ditemukan.
+Unduh file .homestead lalu buka lagi.
+Tata letak lama
+Sebelum {}
+Sebelum kembali ke tata letak lama
+Bisa dipulihkan gratis. Terbaru di atas.
+Barang yang tidak muat tetap dikenai biaya.
+Untuk {}
+Untuk rumah yang tidak terdaftar di Homestead ini
+Windows tidak bisa membaca file
+Rusak atau belum lengkap. Unduh lagi.
+Terlalu besar untuk rumah bersama
+Dari Homestead lebih baru. Perbarui Homestead.
+Tidak ada yang cocok dengan rumahmu
+Menggantikan perubahanmu: {}
+Sudah milikmu, gratis: {}
+Barangmu yang hilang tanpa pengembalian dana: {}
+Dilewati karena tempat atau desain tak tersedia: {}
+Dibuat dengan tampilan lain. Beberapa barang awal berbeda.
+Ruangan lain berubah saat dimasuki.
+Permanen setelah semua barang terpasang
+Dari rekening saat editor ditutup
+Memasang {} dari {}…
+Lihat sekeliling. Belum dibayar atau disimpan.
+Tahan klik kanan untuk melihat sekitar. Belum dibayar atau disimpan.
+Pertahankan
+Kembali
+Tunggu semua barang terpasang
+Tata letak lama gagal disimpan. Tidak ada perubahan.
+Adakan pesta
+Akhiri pesta
+Tamu sedang menuju kemari
+Tamu mulai pulang
+Tidak ada ruang untuk tamu
+Stiker bodi
+Garis
+Gaya garis
+Kaca film
+Kap standar
+Tanpa pengait kap
+Tanpa spoiler
+Bumper depan standar
+Tanpa splitter
+Bumper belakang standar
+Atap standar
+Knalpot standar
+Tanpa stiker atau garis
+Kaca standar
+Lepas komponen terpasang
+Stiker, garis dan kaca film
+Meja stiker
+Pemotong vinil
+Gulungan vinil
+Komputer bengkel
+Curi dan bongkar mobil untuk mendapat uang
+Bengkel bongkar
+Level tertinggi
+Mobil menuju level {}: {} · {}
+Level {}: {} terbuka
+Suku cadang senilai {}
+Ambil tugas
+Bongkar senilai {}
+Ambil suku cadang senilai {}
+Batalkan tugas
+Tidak ada tugas di sekitar.
+{} menunggu ruang di rekeningmu.
+Kredit suku cadang {} untuk alatmu.
+Lingkaran lebih kecil
+Tanpa sambung kabel
+Kredit suku cadang
+Mobil baru pukul 6:00. Tidur untuk mempercepat.
+Tugasmu
+Dibongkar
+Hilang
+Hingga {}
+Bayar
+Jarak
+Warna bisa berbeda
+Pesanan khusus
+Troli las bisa dibeli.
+Lingkaran kini mengecil saat dicari.
+Troli cat semprot bisa dibeli.
+Mobil tugas kini tidak terkunci.
+Meja stiker bisa dibeli.
+Mobil kini bisa dibongkar untuk kredit suku cadang.
+Pesanan khusus kini datang tiap tiga pagi.
+{} perlu Wheelman level {}. Sisa mobil untuk dibongkar: {}. Ambil tugas di komputer bengkel.
+Sisa mobil: {}
+Level pengemudi {}
+Alat ini
+Bersih
+Cepat
+Buruan
+Bonus {} jika kerusakan ringan
+Bonus {} sebelum {}
+Bonus {} dalam {} menit
+Dicari polisi
+Ada pelacak. Terus bergerak
+Ada pelacak. Terus bergerak sampai pelacak mati.
+Pelacak mati
+Lolos dari polisi lalu bawa masuk mobil.
+Selesaikan atau batalkan tugas lain dulu.
+Tugas sudah berakhir. Tugas baru datang pagi hari.
+Kosongkan petak parkir di sini dulu.
+Tidak ada tugas dari komputer ini.
+Curi mobil dulu.
+Mobil hilang.
+Mobil terdaftar. Tidak bisa dibongkar.
+Parkir mobil di petak di sini.
+Masih ada orang di mobil.
+Tugasmu dari {}. Bawa mobil ke sana.
+Mobil sudah di sini.
+Polisi mengikutimu
+Lolos di jalan lalu bawa mobil kembali.
+Cari mobil di dalam lingkaran pada peta.
+Petunjuk
+Lingkaran pada peta kini lebih kecil.
+Mobil pergi sebelum kamu tiba.
+Kamu kehilangan mobil.
+Mobil sudah terdaftar.
+Mobil hancur.
+Tugas gagal
+Mobil sudah didapat
+Bawa ke {} dan parkir di petak.
+Kredit suku cadang {}
+{} kembali dari kredit suku cadang.
+Mobil dibongkar
+Bangun [B]
+Gagal membangun. Periksa log.
+Satu ruangan
+Dua ruangan
+Bengkel
+Kayu ek
+Kayu kenari
+Papan terang
+Motif tulang ikan
+Beton
+Fondasi rendah
+Fondasi tinggi
+Simpan
+Muat
+Hapus
+Ganti?
+Hapus?
+Putar denah
+Cerminkan denah
+Dimuat
+Dihapus
+Denah tak tersedia
+Keluar dan kosongkan perabot dulu.
+Simpan rumah
+Pelapis dinding
+Plester
+Kayu aras
+Bata
+Sirap
+Bilah putih
+Krem
+Hijau sage
+Panel
+Papan tumpuk
+Pelapis dinding
+Panel gelap
+Gaya ruangan
+Ruang tamu
+Dapur pedesaan
+Dapur klasik
+Kamar mandi putih
+Kamar mandi hijau
+Setengah keramik
+Ubin metro
+Ubin hijau
+Pelindung dinding
+Dinding garasi
+Linoleum
+Kotak-kotak
+Segi enam
+Batu terang
+Terakota
+Ubin sabak
+Lantai garasi
+Batu sabak
+Genteng tanah liat
+Atap datar
+Dinding luar
+Dinding dalam
+Tiga ruangan
+Simpan dengan perabot
+Pratinjau di ruangan
+Simpan 1 sampai 48 barang di slot kosong.
+Tidak ada barang yang cocok di sini.
+Teras sudut
+Bentuk L
+Bentuk T
+Rincian
+Pagar dan tiang
+Tangga teras
+Pintu
+Jendela
+Berkaca
+Usang
+Padat
+Kisi
+Bingkai gelap
+Kemiringan atap
+Rendah
+Curam
+Tepi atap
+Pendek
+Lebar
+Tiang pagar
+Penyangga X
+Ukir bubut
+Daun jendela
+Teras tinggi
+Di luar area bangunan
+Ada orang menghalangi
+Kendaraan menghalangi
+Penghalang atau tepi tinggi
+Tidak ada tanah penopang
+Denah terlalu besar: {} bagian. Maksimal {}.
+Ada penghalang setinggi {} m.
+Satu benda kecil akan disingkirkan.
+{} benda kecil akan disingkirkan.
+Tanah turun {} m di sini. Maksimal {} m.
+Tanah turun {} m di depan garasi. Maksimal {} m.
+Tak ada ruang untuk tangga di pintu ini.
+Menunggu lokasi
+Pagar kisi
+Pot taman
+Jalur papan
+Panel jalan masuk
+Bangku taman
+Tekan H lalu B untuk merancang atau memuat rumah.
+Denah
+Dinding
+Dinding
+Pintu dan jendela
+Warna
+Ruangan
+Hapus
+Teras
+Tangga
+Tambah lantai
+Hapus lantai
+Lantai 1
+Lantai 2
+Dua lantai
+Seret dari anak tangga pertama ke arah naik.
+Tangga menghalangi.
+Lantai atas perlu tangga.
+Pintu ganda
+Bukaan pintu
+Pintu yang sesuai
+Pintu tunggal
+Pintu kaca ganda
+Pintu depan
+Pintu geser
+Jendela ganda
+Jendela panorama
+Jendela tinggi
+Jendela kecil
+Jendela sempit
+Jendela geser
+Lemari
+Lemari
+Klik dinding dari dalam ruangan. Klik lagi untuk melepas lemari.
+Klik dinding atau seret sepanjang dinding untuk beberapa jendela.
+Klik dinding. Klik lagi untuk memasang di sisi lain, lalu klik untuk melepas.
+Tak ada pijakan di luar sini.
+Sudah ada lemari di sini.
+Lemari perlu dinding polos di kedua ujung.
+Lahan kosong
+Lantai
+Lanjut
+Denah [T]
+Atap [F]
+Hapus?
+Pilih denah lalu seret ke lahan. R untuk memutar.
+Seret dari sudut ke sudut untuk membuat ruangan.
+Seret sepanjang kisi untuk membuat dinding.
+Seret di atas dinding untuk merobohkannya.
+Klik atau seret di samping rumah untuk membuat teras.
+Arahkan ke empat dinding luar yang lurus.
+Setiap ruangan perlu pintu. Klik dinding.
+Klik dinding. Klik lagi untuk melepas.
+Klik ruangan. Shift + klik untuk seluruh rumah.
+Klik kartu untuk gaya berikutnya.
+Klik kartu untuk mengubah gaya rumah.
+Gambar ruangan dulu.
+Tutup ruangan atau hapus dinding yang lepas.
+Keluarkan perabot sebelum mengubah dinding.
+Memasang atap
+Pembeli menunggu
+Lampu tanam mati
+Kemas
+Dikemas
+Hama memakan daun.
+Tanaman terserang hama
+Tanaman ganja
+Filter karbon
+Ganti bohlam di salah satu tanamannya.
+Ganti bohlam
+Panel kontrol
+Panen seluruh lingkaran sekaligus, kemas nanti
+Titik pengantaran
+Diantar
+Rak pengering
+Kosong
+Isi sekali agar tanaman disiram otomatis
+Isi tangki
+Pot kosong
+Segar
+Tanam dan jual ganja dengan alat di Peningkatan. Jika mati, alat hanya jadi perabot.
+Lampu tanam
+Ruang tanam
+Level petani {}
+Tumbuh
+Pertumbuhan
+Tergantung: {}
+Panen semua
+Panen
+Dipanen
+Kecurigaan
+Level maksimal
+Gulungan selang
+Tumbuh di sini
+Perlu level petani {}.
+Mulai layu. Segera panen.
+Air bocor sampai habis. Perbaiki kebocoran.
+Hilangkan bau dalam lingkaran
+Bocor
+Dekatkan ke tanaman di bawah lampu
+Butuh air
+Baru di Peningkatan: {}.
+Di luar jangkauan lampu tanam
+Tidak membawa tas
+Tanpa lampu
+Tidak ada tanaman tersinari di lingkaran. Pindahkan lewat Dekorasi.
+Belum dikemas
+Nanti saja
+Belum terjual
+Di rak
+Basmi hama
+Taruh tanaman ganja dalam lingkaran lewat Dekorasi.
+Tambah filter karbon atau hentikan penyiraman sementara.
+Tanam semua
+Ditanam
+Tanam seluruh lingkaran sekaligus
+Tanaman hilang: {}. Unit hilang dari rak: {}.
+Tanaman: {}
+Penggerebekan polisi
+Profesi
+Taruh tanaman ganja dalam lingkaran
+Jual atau simpan di bagasi.
+Taruh tas di bagasi mereka, {} km {}.
+Taruh tas di bagasi, {}
+Siap panen
+Sebagian sudah layu.
+Perbaiki kebocoran di tangki air.
+Perbaiki kebocoran
+Berhenti
+Keluarkan dari bagasi dulu.
+Lampu tanam perlu bohlam baru.
+Game tidak mengambil hasil panen.
+Tas tetap disimpan game.
+Bau menyengat
+Tanaman berhenti tumbuh. Ganti bohlam di salah satunya.
+Tanaman berhenti tumbuh. Perbaiki kebocoran.
+Penggerebekan!
+Polisi mulai bertanya
+Polisi menggerebek ruang besar yang bau. Matikan agar tidak ada penggerebekan.
+Kamu digerebek
+Tangki penuh
+Tangki air bocor
+Polisi datang saat kecurigaan 100%. Hentikan penyiraman sampai turun.
+Mereka pergi tanpa membawa apa pun.
+Pertumbuhan terhenti. Basmi hama di salah satu tanaman.
+Lampu ini sudah menerangi {} tanaman
+Sisa waktu
+Terlalu banyak untuk lampu ini: {}
+Unit untuk tasmu: {}. Pembeli ada di peta.
+Unit dijemur: {}. Kemas kapan saja.
+Sisa unit: {}
+Siram satu tanaman kering agar seluruh lingkaran tersiram.
+Tangki air
+Siram semua
+Siram satu tanaman untuk seluruh lingkaran
+Ganja
+Tanpa lampu: {}
+Bisa dipakai mulai level petani {}
+Tas penuh
+Pembeli membayar {}% lebih tinggi.
+{} masuk ke rekeningmu.
+{} perlu level petani {}. Sisa unit yang harus dijual: {}.
+{} dari {} tanaman
+Jalan setapak
+Jalan masuk
+Teras
+Petak tanaman
+Batu pipih
+Kerikil halus
+Kerikil kasar
+Aspal
+Lempeng batu
+Paving
+Tepi bata
+Tepi kayu
+Tepi batu
+Belokan melengkung
+Belokan siku-siku
+Bunga
+Tanaman hijau abadi
+Kering dan berduri
+Luar
+Ada air di sini.
+Terlalu curam: {}%. Maksimal {}% di sini.
+Tanah terlalu bergelombang untuk mobil.
+Lahan tak muat tambahan paving.
+Terlalu banyak perubahan. Mulai ulang game untuk lanjut.
+Seret jalur. Satu belokan tiap seretan.
+Seret jalan masuk. Satu belokan tiap seretan.
+Seret dari sudut ke sudut untuk teras.
+Seret dari sudut ke sudut untuk petak tanaman.
+Seret di atas bagian yang ingin dihapus.
+Petak parkir
+Garis
+Tanpa garis
+Klik posisi mobil. R untuk memutar.
+Seluruh petak parkir harus di atas jalan masuk atau paving.
+Ada pintu, tangga atau dinding menghalangi.
+Sudah ada petak parkir di sini.
+Lahan muat {} petak parkir.
+Ada mobil tersimpan di sini. Pindahkan ke petak lain dulu.
+Petak kosong ikut hilang bersama alasnya.
+Tambah, pindahkan dan hapus perabot.
+Adopsi atau lihat peliharaan di sini.
+Kapal
+Kapal: {}
+Mobil terdaftar: {} / {}
+Tombol
+Beli rumah dengan parkiran agar mobil menunggumu di sini.
+Mobil
+Ubah
+Dekorasi
+Bawaan
+Dermaga
+Masukkan mobil, turun dan tunggu pemberitahuan.
+Tempat lain
+Semua pengaturan dan harga tetap kembali ke awal. Tekan lagi untuk setuju.
+Fitur
+Dibayar dengan kredit Homestead. Konfirmasi dulu.
+Untuk mobil terdaftar. Pesan di sana atau kendarai masuk.
+Petak kosong
+Perabot
+Jarak buka garasi
+Jarak buka gerbang
+Umum
+Kembali gratis ke tata letak sebelum impor.
+Masuk
+Langsung ke pintu masuk.
+Pergi ke rumah lewat halamannya atau tandai di peta dan tekan tombol Homestead.
+Tamu datang untuk menari, minum dan duduk sampai pesta berakhir.
+Impor
+Disimpan
+Tersimpan. Pilih Urungkan atau Tata letak lama untuk memulihkan.
+Petunjuk tombol
+Tata letak
+Angkat
+Angkat, putar 1°
+Kunci pintu
+Kunci atau atur jarak buka gerbang dan garasi.
+Pintu terkunci hanya terbuka untukmu.
+Lihat sekitar
+Mencari kendaraanmu…
+Buat file untuk dibagikan. Hanya berisi perabot.
+Kelola
+Kelola garasi
+Kelola rumah
+Tandai rute di peta.
+Pindahkan {}
+Terdekat
+Belum ada garasi yang dijual.
+Tidak untuk mobil ini.
+Letakkan di petak rumah atau garasi lain.
+Kapal tetap di dermaga. Buka kapal ini untuk mengganti dermaga.
+Belum ada perubahan
+Buka
+Membuka menu ini. Pilih lalu tekan huruf atau angka.
+Jika mau, letakkan mangkuk atau ranjang hewan di rumah.
+Arahkan lalu lepas
+Kembalikan semua barang asli.
+Taruh di sini
+Pulihkan
+Pulihkan ke awal
+Lihat tata letak bersama di ruanganmu sebelum membayar.
+Lihat kapal, panggil atau kirim ke dermaga lain.
+Lihat mobil dan pindahkan ke petak lain.
+Pilih
+Bagikan
+Bagikan atau impor
+Bagikan perabotmu atau coba rumah yang dibagikan orang lain.
+Tampilkan tombol Homestead di rumah dan saat game dimulai.
+Urutkan: {}
+Petak {} kosong
+Petak {}.
+Keluar
+Gaya
+Tukar petak dengan {}.
+Kunci sudah milikmu.
+Gunakan jarak bawaan
+Tujuan
+Lokasi
+Kapalmu hancur. Pulihkan lewat menu Kendaraan.
+Tamu pamit dan pulang.
+Sisa kredit {}.
+{} terjual.
+{} tersisa di rekening.
+Dapatkan petak parkir
+Dapatkan komputer bengkel
+Gunakan komputer
+Dapatkan lampu tanam
+Atur tanaman
+Siram tanaman
+Pasang panel bodi baru
+Cat mobil
+Tambah stiker dan kaca film
+{} tugas per hari
+Mobil lebih bagus
+Mobil terbaik
+Curi mobil paling langka
+Siram semua sekaligus
+Siram otomatis
+Panen semua sekaligus
+Filter menyamarkan bau
+Tanami semua pot
+{} tanaman
+Ambil tugas
+Curi mobil
+Bongkar mobil
+Siram
+Jual
+Mobil biasa
+Pohon Natal
+Tas hadiah
+Kado terbungkus
+Neon Homestead
+Lampu rusa
+Lampu pohon
+Karangan bunga
+Lukisan musim dingin
+Bintang utara
+Kaus kaki Natal
+Karpet Natal
+Topi Santa
+Bola salju
+Rumah kue jahe
+Lilin perayaan
+Natal
+Paket Natal
+24 dekorasi
+Antrekan unduhan
+Tutup game dan buka Homestead Installer.
+Konfirmasi unduhan di Add-ons.
+Masuk antrean pemasang
+Gagal mengantrekan unduhan
+Atap
+Tampilan rumah
+Asli
+Art Deco
+Rumah Conch
+Mediterania
+Rumah pertanian
+Craftsman
+Kolonial
+Pueblo
+Pondok Nordik
+Rumah warna-warni
+Tanpa cat
+Putih
+Gading
+Kuning mentega
+Persik
+Merah muda lembut
+Ungu muda
+Mint
+Hijau laut muda
+Biru langit
+Abu merpati
+Pasir
+Kuning tanah
+Koral
+Merah tua
+Cokelat tanah
+Zaitun
+Hijau hutan
+Hijau kebiruan
+Biru tua
+Abu sabak
+Arang
+Bingkai jendela
+Plester dicat
+Kisi-kisi
+Bahama
+Papan
+Di atas bukaan
+Lis atap
+Pelat peneduh
+Sudut
+Balok batu
+Pita dinding
+Di bawah ambang
+Tiga garis
+Lampu pintu
+Lampu gudang
+Tudung kaca
+Tabung kaca
+Atap logam berlipat
+Sirap aspal
+Sirap kayu aras
+Pecahan kerang
+Dek kayu
+Ubin kotak-kotak
+Ubin terakota
+Tropis
+Pagar tanaman rapi
+Taman pondok
+Talang dan pipa
+Cerobong
+Kotak bunga jendela
+Kanopi
+Logam gelap
+Tembaga
+Diplester
+Cerobong logam
+Sepanjang dinding
+Kayu dicat
+Keranjang besi
+Bergaris
+Kanvas
+Melengkung
+Logam
+Tumbuh: {} menit
+Tanam bibit
+Rawat tanaman
+Tanaman ungu
+Pesanan besar
+{} menit
+Tidur melewati {} menit, sekali tiap panen.
+Ambil sebisanya lalu keluar.
+Ganja ungu
+Pesanan terlewat
+Pesanan lain datang saat panen berikutnya.
+Pesanan besar
+Pesanan besar
+{} untuk {} unit. Tiba sebelum {}, {} km {}.
+Jumlah kurang
+Mereka ingin {} unit. Kamu punya {}.
+Taruh {} unit di bagasi, {}
+Terjual
+Pesanan besar mulai masuk.
+Siap panen
+Tiba di {} dalam satu jam.
+Tanaman berhenti tumbuh
+Ada masalah di {}.
+Tanaman kering
+Siram di {}.
+Potong sekarang
+Potong semua sekarang
+Isi tangki air agar tanaman tumbuh.
+Periksa lagi sekitar {} menit.
+Unit di rak: {}. Kemas sebelum polisi datang.
+Butuh rumah
+Hewan kecil
+Gratis. Tinggal di halaman.
+Gratis. Tinggal di dalam rumah.
+Rumahnya terjual. Bisa tinggal di sini.
+{} kini tinggal di sini.
+Bebek
+Ayam jantan
+Kalkun
+Dodo
+Babi hutan
+Rusa
+Kelinci
+Kura-kura
+Iguana
+Nuri
+Kakatua
+Ular
+Rakun
+Oposum
+Sigung
+Armadilo
+Berang-berang
+Mesin arkade
+Bidik
+Tembak
+Isi ulang
+Pukul
+Ancam
+Lempar
+Tembak
+Bom
+Jeda
+Lanjut bermain
+Pergi
+Main
+Petak kini untuk mobil ini. Parkir mobil sebelumnya di petak lain agar tersimpan.
+Petak untuk mobil lain. Parkir di tempat lain atau pilih Kosongkan petak di Kendaraan.
+Salin tautan
+Tautan disalin. Tempel di browser.
+Salin ini dulu lalu buat file. Hanya salinan terakhir yang tersimpan.
+Pemain berbagi rumah di #your-homes
+Gagal menyalin. Ketik di browser: {}
+Kredit dipakai untuk pembelian rumah berikutnya.
+Beli {}, {} setelah kredit rumah
+Bayar {} dengan kredit Homestead dan {} dari rekening.
+Apakah saldo berkurang {} saat pembelian terhenti?
+Buka lemari senjata
+Tidak ada petak parkir di sini.
+Mobil di garasi ini disimpan game sehingga alat tidak berfungsi.
+Parkir mobil di depan garasi.
+Parkir di depan garasi
+Jika masuk, mobil disimpan sebagai milikmu dan tugas berakhir.
+Bawa ke {} lalu parkir di depan.
+Pilih senjata
+Lemari senjata
+Bentuk atap
+Limas
+Pelana
+Belakang tinggi
+Depan tinggi
+Jendela persegi
+Tepi atap
+Menjorok
+Bertingkat
+Kanopi pintu
+Pelat
+Miring
+Melengkung
+Modern
+Semua tanamanmu
+Batasmu {} tanaman. Panen sebagian dulu.
+Bisa menanam {} tanaman sekaligus
+Perlu lampu tanam. Tiap lampu mencakup delapan tanaman.
+Menumbuhkan delapan tanaman terdekat
+Batas tanaman: {}.
+Hasil bertambah seperempat, bau dua kali lipat. Juga perlu lampu tanam.
+Belum satu unit penuh. Tanaman berikutnya menambah jumlahnya.
+Rumput rapi
+Linting sendiri
+Lintingan lebih kuat
+Lintingan: {} dari {}
+Saku penuh. Gunakan satu dari roda senjata bagian Barang.
+Satu unit memenuhi saku.
+Perlu ganja di tas untuk melinting.
+Baki linting
+Linting sendiri. Pulihkan kesehatan dan stamina
+Buat lintingan
+Belum dilinting
+Game tidak mengambil lintingan.
+Sudah dilinting
+Lintingan: {}. Buka roda senjata bagian Barang.
+Lintingan ungu: {}. Satu memulihkan kesehatan penuh.
+Pagar dan tembok
+Pagar bilah
+Pagar peternakan
+Panel kayu
+Panel putih
+Besi tempa
+Kawat jaring
+Tembok penyekat
+Tembok bata
+Tembok plester
+Tarik garis
+Keliling lahan
+Klik untuk memagari lahan. Jalur dan jalan masuk tetap terbuka.
+Seret pagar. Mulai atau akhiri dekat tiang agar tersambung.
+Terlalu banyak objek. Pendekkan pagar atau hapus sebagian.
+Panel ini perlu garis lebih panjang.
+Pagar lain menghalangi.
+Tanah terlalu tidak rata untuk panel.
+Kosongkan akses ke garasi.
+Merokok bersama tamu
+Ganja di tas: {}
+Perlu ganja di tas untuk merokok.
+Memakai satu unit. Kamu duduk jika ada kursi dan tamu ikut bergabung.
+Isap ganja
+Belum menyala
+Kosongkan tangan dulu. Ganja masih ada.
+Klik pagar atau bukaan jalan setapak untuk pintu kecil.
+Klik pagar atau bukaan jalan masuk untuk gerbang mobil.
+Pintu pejalan kaki
+Gerbang mobil
+Sisakan satu panel penuh di tiap sisi gerbang.
+Jalur ini lebih lebar dari gerbang.
+Sisakan ruang di samping agar gerbang bisa digeser.
+Gerbang perlu tanah lebih rata.
+A pilih    Y arahkan ke lahan
+A selesai    B batal    LT gerak halus
+LS geser    X putar petak    A taruh    Y alat
+LS geser    RS putar    LB/RB zoom    A taruh    Y alat
+LS geser    RS putar    LB/RB zoom    A mulai    Y alat
+Bangun
+Berita
+Belanja
+Musik
+Matikan TV ‹ {} ›
+Pilih lampu lalu klik ruangan. L mengganti lampu.
+Jauhkan lampu dari lubang tangga.
+Lampu ini akan menggantung di atas lemari.
+Tidak ada
+Tabung
+Kaca persegi
+Lampu gantung enamel
+Lampu gantung lembut
+Lampu ruangan
+Lampu ini perlu ruang lebih luas.
+Pindahkan perabot di bawah lampu ini dulu.
+Lampu gantung besi
+Bola kisi
+Kaca prisma
+A pasang    LT gerak halus    B kartu
+Pilih lampu atau angkat atap untuk melihat ruangan.
+Penerangan otomatis
+Lampu kerja dan aksen
+Lampu kerja saja
+Lampu aksen saja
+Arahkan ke lampu di ruangan ini.
+Arahkan ke dalam ruangan.
+Pilih dinding polos untuk lampu ini.
+Sesuaikan dengan dudukan dinding atau plafon.
+Pindahkan lampu agar menghadap dinding lain.
+Batas gerak tercapai.
+Plafon I
+Plafon II
+Lampu dinding
+Tata letak
+Edit lampu
+Kontrol
+Tambah lampu
+Putar 15°
+Turunkan 5 cm
+Naikkan 5 cm
+Ganti
+Atur satu lampu
+Atur seluruh ruangan
+Sakelar dinding
+Contoh lampu
+Di tengah
+Sesuaikan ruangan
+Sepasang di meja tengah
+Deretan lorong
+Dua sorot
+Lampu utama
+Lampu kerja
+Lampu aksen
+Warna asli
+Hangat
+Netral
+Sejuk
+25%
+50%
+75%
+100%
+Sore hari
+Arahkan ke tempat baru. Kembali untuk membatalkan.
+Klik ruangan untuk memasang atau melepas sakelar.
+Arahkan dekat dinding polos dari dalam ruangan.
+Hanya lampu gantung yang bisa diturunkan.
+Sisakan dua meter di bawah lampu.
+Beri jarak antarlampu.
+Pasang lampu di sini atau lepas sakelar.
+Sisakan ruang di dinding untuk sakelar.
+Lampu sorot bawah
+Lampu gantung tiga lengan
+Kaca opal
+Silinder linen
+Tabung panjang
+Mangkuk gantung
+Silinder berjeruji
+Lampu gudang
+Setengah bulan
+Lampu dinding bulat
+Lampu lukisan
+Kaca bertingkat
+Kaca beralur
+Rak bercahaya
+Lampu lis lemari
+Lampu lainnya
+Pilih gambar atau tekan L.
+Pilih lampu plafon untuk tata letak ini.
+Penutup jendela
+Angkat atap untuk mengatur jendela.
+Jauhkan lampu dari aksesori jendela.
+Atur ulang tirai tipis
+Atur ulang penutup jendela
+Buka tirai tipis
+Tutup separuh tirai tipis
+Tutup tirai tipis
+Buka gorden
+Tutup separuh gorden
+Tutup gorden
+Buka kerai
+Tutup separuh kerai
+Tutup kerai
+Jauhkan aksesori jendela dari tangga.
+Lemari tidak menyisakan ruang di jendela ini.
+Sisakan ruang dekat jendela agar pintu bisa dibuka.
+Aksesori bertemu di sudut. Coba dua kerai.
+Jauhkan perabot dari jendela ini dulu.
+Gorden
+Kerai
+Warna
+Aksesori
+Sesuaikan
+Tirai tipis
+Linen berlipat
+Gorden beludru
+Gorden kafe
+Kerai horizontal
+Daun jendela kisi
+Tirai lipat
+Tirai anyaman
+Kerai gulung
+Kerai bermotif
+Kerai kedap cahaya
+Rami
+Madu
+Laguna
+Nila
+Merah delima
+Kuningan
+Besi
+Sampai ambang
+Di bawah ambang
+Sampai lantai
+Setengah terbuka
+Tertutup
+Tanpa tirai tipis
+Tirai tipis terbuka
+Tirai tipis separuh
+Tirai tipis tertutup
+Pilih jendela berhias untuk menyalin aksesori.
+Lepas penutup
+Seluruh ruangan
+Satu jendela
+Tambah jendela di ruangan ini dulu.
+Pasang tirai tipis di belakang linen atau beludru dulu.
+Pilih penutup jendela dulu.
+Salin aksesori
+Terlalu banyak tirai tipis. Coba linen atau kerai.
+{} perlu Pilot level {}. Sisa tugas terbang: {}. Ambil di meja penerbangan hanggar.
+Level pilot {}
+Sisa tugas: {}
+Dapatkan hanggar
+Dapatkan meja penerbangan
+Gunakan meja penerbangan
+Terbang ke sana
+Ke hanggar
+Parkir helikopter di rumah
+Beli pesawat sendiri
+Helikopter lebih langka untuk dicuri
+Beberapa kiriman, satu batas waktu
+Curi helikopter dari atap
+Penerbangan terjauh dengan bayaran tertinggi
+Pesawat termahal
+Dapatkan uang dari penyelundupan udara dan pencurian helikopter
+Simpan satu helikopter di rumah ini
+Tugas menuju level {}: {} · {}
+Helikopter
+Kiriman
+Pesawat
+Menuju hanggar
+Jenis
+Biaya
+Hanggar penuh. Simpan satu di helipad atau lepaskan satu.
+Meja penerbangan hanya berfungsi di hanggar.
+Meja penerbangan
+Tekan lagi untuk melepas permanen.
+Bukan milikmu lagi.
+Segera tiba di hanggar.
+Tekan lagi untuk membayar {}.
+Serahkan senilai {}
+Ganti seharga {}
+Datangkan dengan biaya {}
+Lepaskan
+Beli seharga {}
+Tugas baru pukul 6:00. Tidur untuk mempercepat.
+Daratkan pesawat di hanggar untuk menyimpannya.
+Tugas
+Pesawat udara
+Terbang rendah
+Bonus {} jika tetap di bawah {} m
+Muatan masuk. Sisa kiriman: {}
+Daratkan helikopter di hanggar.
+Ambil helikopter dari atap bertanda di peta.
+Diam di dalam pesawat di hanggar agar muatan masuk.
+Helipad
+Pesawat hancur. Ganti lewat meja penerbangan.
+Helipad hanya untuk helikopter.
+Ada pesawatmu yang lain di sini.
+Pesawat tersimpan di sini sampai kamu kembali.
+Helipad hilang. Helikopter menunggu di hanggar.
+Ada orang di dalam.
+Terbang rendah
+Kiriman kilat
+Tugas atap
+Muatan besar
+Muatan besar
+Penerbangan rendah
+Kiriman kilat tersedia. Antar beberapa muatan sebelum waktu habis.
+Muatan besar kini datang tiap tiga pagi.
+Muatan siap
+Tidak ada tugas dari meja ini.
+Tugas selesai
+Jatuhkan
+Helikopter hilang.
+Masih ada orang di helikopter.
+Helikopter ada di sini.
+Memuat
+Tetap diam.
+Muatan masuk
+Tetap di bawah {} m agar tidak terdeteksi radar.
+Pesawat dan muatan hilang.
+Muatan jatuh bersama pesawat.
+Radar mendeteksimu
+Terbang rendah dan lolos dari polisi sebelum menjatuhkan muatan.
+Muatan dijatuhkan
+Sisa kiriman: {}
+Helikopter pergi sebelum kamu tiba.
+Helikopter didapat
+Lolos dari polisi lalu mendarat di hanggar.
+Kamu kehilangan helikopter.
+Helikopter hancur.
+Tersembunyi
+Terlalu tinggi
+Terlihat
+Tinggi
+Kiriman berikutnya: {}
+Turun di bawah {} m untuk menjatuhkan muatan.
+Kosongkan area depan hanggar dulu.
+Membawa muatan tugasmu.
+Kipas plafon
+Plafon
+Lapisan
+Lis
+Balok
+Hiasan plafon
+Kecepatan kipas
+Putih kapur
+Plester pasir
+Biru telur asin
+Papan ek
+Papan birch
+Ubin pres
+Papan garasi
+Lis lengkung
+Lis bergerigi
+Lampu tersembunyi
+Melintang
+Memanjang
+Panel cekung
+Cincin berlapis emas
+Roset
+Kipas cepat
+Kipas lambat
+Kipas mati
+Kipas sesuai desain
+Hentikan kipas
+Angkat atap untuk mengatur plafon.
+Pilih lapisan. Tab ganti kelompok, N ganti lapisan.
+Atur kecepatan awal kipas di ruangan.
+Jauhkan lampu dari balok dan lis.
+Hiasan plafon perlu lampu gantung atau kipas.
+Sisakan ruang di tepi dinding untuk lampu tersembunyi.
+Sisakan ruang di bawah lis plafon.
+Terlalu banyak tirai tipis dan kipas. Coba linen atau lampu lain.
+Terbang rendah membawa muatan
+Mendarat di landasan jauh
+Naik pesawat lalu helikopter
+Lebih banyak pesawat dijual
+Termasuk pesawat {}. Menyimpan pesawat dan bisa dipasangi meja penerbangan untuk tugas penyelundupan.
+Diam di dalam pesawat di hanggar agar muatan masuk.
+Diam di dalam helikopter di hanggar agar muatan masuk.
+Terbang ke landasan di peta, mendarat lalu diam.
+Muatan masuk. Mendarat di hanggar lalu diam.
+Muatan masuk. Mendarat di atap bertanda di peta lalu diam.
+Pesawat atau helikopter
+Pesawat lalu helikopter
+Penjemputan
+Estafet
+Helipad dan pesawat
+Tugas estafet
+Helikopter langka
+Kini ada tugas estafet dengan pesawat lalu helikopter, serta pencurian helikopter dari atap.
+Landasan
+Mendarat di sini
+Mendarat di atap: {}
+Mendarat di hanggar: {}
+Membongkar muatan
+Muatan di hanggar
+Salah kendaraan udara
+Muatan ini perlu pesawat.
+Muatan ini perlu helikopter.
+Atap terisi
+Pindahkan pesawat dari landasan dulu.
+Pintu garasi
+Arahkan ke dua dinding luar dengan dua petak kosong di belakang.
+Pintu berpanel
+Pintu gulung
+Garasi terbuka
+Klik atau seret di samping rumah untuk menambah garasi terbuka.
+Tahan untuk membuka menu. Pilih lalu tekan View atau tahan dua tombol lain sekaligus. Kiri dan kanan menonaktifkan.
+Start dan View membuka layar game. Pilih View saja atau dua tombol lain.
+Tekan View atau tahan dua tombol lain sekaligus lalu lepaskan.
+Tahan untuk kelola garasi
+Tahan untuk kelola rumah
+Rumah panggung
+Jangan pasang tiang di depan pintu garasi geser.
+Balkon
+Teras atap
+Klik atau seret di atap atau sepanjang dinding untuk menambah balkon.
+Tiang teras
+Lengkungan
+Pilar persegi
+Baja tipis
+Halaman dalam
+Cat pesawat
+Pasang perlengkapan tugas
+Peringatan radar
+Muatan berisiko, bayaran lebih besar
+Simpan hasil curian
+Cat {}
+Unik
+Stiker
+Hanya berfungsi di hanggar.
+Tidak ada pesawatmu di hanggar ini.
+Cat
+Warna
+Perlengkapan
+Tidak ada untuk pesawat ini
+Cat baru membuat polisi kehilangan jejak
+Pesawat berikutnya
+Polisi mengenali catnya
+Polisi belum mengenali catnya
+Cat dikenali
+Dikenali polisi
+Ambil risiko, hingga {}
+Simpan dengan biaya {}
+Periksa pesawat
+Sudah terpasang di pesawatmu.
+Alat pengecatan
+Cat ulang pesawat agar tidak dikenali radar
+Meja pesawat
+Pasang lampu sorot, penyemprot tanaman dan alat lain untuk tugas
+Pemindai radar
+Lihat jarak radar dan dapatkan waktu tambahan untuk turun
+Kargo berisiko
+Bayaran lebih tinggi, batas terbang lebih rendah, polisi lebih banyak
+Helipad dan alat pengecatan bisa dibeli. Meja penerbangan kini menjual pesawat.
+Meja pesawat bisa dibeli. Pilihan pesawat bertambah di meja penerbangan.
+Helikopter langka muncul di atap. Kamu bisa menyimpan hasil curian.
+Pemindai radar bisa dibeli. Alat cat punya warna dan stiker. Pilihan pesawat bertambah.
+Kargo berisiko bisa dibeli. Pilihan pesawat bertambah di meja penerbangan.
+Lampu sorot
+Penyemprot tanaman
+Lepas pintu
+Bayaran lebih tinggi malam hari
+Radar lebih lambat mendeteksi saat siang
+Jatuhkan muatan dari tempat lebih tinggi
+Muatan diambil dari landasan tanpa terdeteksi
+Muatan diterbangkan tanpa terdeteksi
+Kargo berisiko terkirim
+Kiriman kilat tepat waktu
+Helikopter dicuri dari atap
+Terbang malam dengan lampu sorot
+Helikopter dicuri dengan kerusakan ringan
+Muatan besar diterbangkan tanpa terdeteksi
+Malam
+Bonus {} jika selesai pukul 21:00 sampai 5:00 dengan lampu sorot
+Polisi mengenali catmu
+Radar kini mendeteksi pesawat di atas {} m. Cat ulang di hanggar.
+Helikopter milikmu
+Polisi mengenali catnya. Cat ulang sebelum membawa muatan.
+Polisi mengenali cat ini. Ganti untuk kargo berisiko.
+Radar
+Pesawat belum bisa diubah. Coba lagi.
+Jalan [V]
+Dari atas [V]
+Jalan
+Dari atas
+Tidak ada lantai lain
+Zoom
+Geser tampilan
+Dinding senjata
+Senjatamu
+Senjata milikmu muncul di sini.
+Di dinding: {} · Senjata: {}
+Senjata tergantung: {}
+Tidak muat: {}
+Tidak dimuat game: {}
+Gagal menyimpan. Cek homestead.log.
+Turunkan
+Gantung
+Isi dinding
+Selesaikan gambar untuk melihat pratinjau.
+Menggambar pratinjau…
+Simulasi cahaya dan bayangan tanpa perabot
+Pagi
+Siang
+Matahari terbenam
+Tengah malam
+Sesudah
+Sebelum
+Tampilan jalan
+Ruangan berikutnya
+Putar tampilan
+Pertahankan tampilan
+Kembali mengedit
+Pratinjau [Z]
+Tampilan interior
+Klik ruangan untuk mengubah seluruh rumah.
+Seluruh rumah
+Tutup saat senja
+Pertahankan posisi
+Teras ke gerbang
+Mobil di sini. Turun dan bongkar lewat komputer bengkel.
+Gunakan petak terbuka di lantai ini. Bagian depan tinggi perlu dinding luar.
+Seret melintasi sayap. Sertakan teras untuk menyambung atapnya. Tampilkan atap untuk memeriksa.
+Pilih petak di lantai ini. Tampilkan atap untuk memeriksa.
+Bubungan melintang
+Bubungan memanjang
+Penutup berventilasi
+Jendela atap
+Depan bertingkat
+Depan melengkung
+Kosongkan sayap
+Landai
+Kemiringan sedang
+Curam
+Mundur setengah petak
+Bubungan di tengah
+Maju setengah petak
+Sayap bangunan
+Tangga lurus
+Tangga L
+Tangga balik
+Pilar pesisir
+Sekat kisi
+Pilih tepi garasi terbuka yang bebas dari tangga dan pintu garasi.
+Pilih tepi luar garasi terbuka untuk memasang atau melepas sekat kisi.
+Pilih balkon dengan ruang kosong di bawahnya.
+Pilih balkon menjorok. Penyangga perlu dinding kosong di bawah.
+Terlalu banyak kaca. Pilih pagar logam.
+Gambar balkon
+1,22 m
+2,03 m
+Pagar logam
+Pagar kaca
+Tanpa penyangga
+Penyangga
+Penyangga tipis
+Lampu bawah
+Pilih tepi teras kosong. Tangga depan perlu satu petak di pintu.
+Pilih tepi teras tempat jalan bertemu tangga.
+Tangga di sini
+Tangga depan besi
+Tangga depan berubin
+Pilih pintu garasi yang ada.
+Bukaan 2,90 m
+Bukaan 3,60 m
+Lebar penuh
+Aksesori ini perlu jendela kosong.
+Pilih lapisan lalu arahkan ke dinding luar.
+Pilih dinding sayap atap.
+Pilih dinding luar garasi.
+Pilih deret jendela yang sama.
+Pilih jendela luar.
+Satu petak
+Sepanjang dinding
+Sayap
+Deret jendela
+Kanopi dan kotak bunga
+Atur ulang
+Dasar polos
+Dasar bata
+Dasar batu
+Ceruk standar
+Ceruk dalam
+Bingkai rata
+Kelompokkan jendela
+Pisahkan jendela
+Atur ulang jendela
+Tanpa kanopi
+Tanpa kotak
+Eksterior
+Lokal
+Warna rumah
+Terlalu banyak kaca atau kain tipis. Lepas beberapa panel.
+Terlalu banyak area untuk dibersihkan. Dekatkan bangunan.
+Terlalu banyak lapisan. Gunakan lagi bahan yang sudah ada.
+Bagian
+Objek
+Model 3D
+Memori tekstur
+Bagian tembus cahaya
+Pembersihan rumput
+Rumah tamu
+Studio
+Gudang kebun
+Bangunan utilitas
+Selesaikan bangunan ini dulu.
+Tidak bisa membangun di sini.
+Pilih Hapus untuk membuang satu bangunan.
+Seret bangunan terpilih atau geser setengah petak tiap langkah.
+Beri jarak antarbangunan dan kosongkan pintu masuk.
+Bangunan
+Sebelumnya
+Gandakan
+Gazebo
+Paviliun
+Dapur luar
+Pergola
+Pilih denah tertutup untuk membuat dinding.
+Atap harus tetap tersambung.
+Taruh meja di tepi luar yang kosong.
+Pindahkan barang tetap atau di tepi dulu.
+Perabot menghalangi.
+Jangan halangi rumah asli dan fasilitasnya.
+Kosongkan pintu depan dan titik kedatangan.
+Seluruh bangunan harus di dalam lahan.
+Putuskan jalur bertanda dulu.
+Sambungan
+Sisi jalan
+Putuskan
+Pilih tepi yang menghadap jalan.
+Pilih sambungan. Paving tetap ada.
+Seret antara tanda. Mulai dari ruas pertama.
+Sisakan ruang untuk berbelok.
+Sisakan lebih banyak ruang di atas.
+Jalur terhalang.
+Jalur pejalan kaki
+Jalur kendaraan
+Rapatkan ke pintu dan gerbang
+Penempatan bebas
+Dekati pintu atau dinding yang sesuai.
+Sejajarkan
+Hadap jalan
+Mulai pergola dari dinding.
+Seret lurus.
+Cari tanah lebih rata.
+Sisakan tiga kotak tiap arah.
+Jalur beratap
+Lorong terbuka
+Pergola menempel
+Teras terhubung
+Lintasi minimal tiga kotak dengan kemiringan tetap.
+Sisakan tujuh kotak di tanah hampir rata.
+Tangga taman
+Akhiri jalan masuk di titik pelebaran.
+Jalan usang
+Pelebaran ujung
+Bahu kerikil
+Seret senjata ke baris. Seret kembali ke daftar untuk melepas.
+Baris
+Posisi
+Pindah atau lepas
+Sembunyikan gambar mobil
+Tampilkan gambar mobil
+Sembunyikan
+Tanam
+Jual ganja, {}
+Bong
+Gunakan sendiri atau bersama tamu
