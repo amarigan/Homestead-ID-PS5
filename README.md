@@ -1,8 +1,8 @@
 # Homestead ID PS5 🇮🇩
 
-**Terjemahan Indonesia oleh amarig** · APK v4 · Android 10 ke atas · Versi uji
+**Terjemahan Indonesia oleh amarig** · APK v4.1 · Android 10 ke atas · Versi uji
 
-[**Unduh APK Homestead ID v4**](https://raw.githubusercontent.com/amarigan/Homestead-ID-PS5/main/Homestead-ID-v4.apk) · [Checksum APK](./SHA256SUMS.txt)
+[**Unduh APK Homestead ID v4.1**](https://raw.githubusercontent.com/amarigan/Homestead-ID-PS5/main/Homestead-ID-v4.1.apk) · [Checksum APK](./SHA256SUMS.txt)
 
 Aplikasi ini menerjemahkan menu **Homestead 0.5.3** untuk GTA VI di PS5. Prosesnya berjalan di HP tanpa internet dan tanpa Termux. Teks cerita dan subtitle GTA VI tidak berubah.
 
@@ -10,7 +10,7 @@ Aplikasi ini menerjemahkan menu **Homestead 0.5.3** untuk GTA VI di PS5. Prosesn
 
 ## 1. Siapkan tiga file
 
-- **Di HP** — [Homestead ID v4.apk](https://raw.githubusercontent.com/amarigan/Homestead-ID-PS5/main/Homestead-ID-v4.apk) untuk menerjemahkan DLL.
+- **Di HP** — [Homestead ID v4.1.apk](https://raw.githubusercontent.com/amarigan/Homestead-ID-PS5/main/Homestead-ID-v4.1.apk) untuk menerjemahkan DLL.
 - **Mod asli** — [Homestead-0.5.3.zip](https://git.gtahub.st/seven/homestead/releases/download/v0.5.3/Homestead-0.5.3.zip). Pilih ZIP standar versi 0.5.3. Versi lain, paket Pengvin, dan installer PC tidak cocok dengan APK ini.
 - **Di PS5** — [VIModLoader beta 0.35.elf](https://raw.githubusercontent.com/flashierpeak/VIModLoader/main/release/VImodloader-beta-0.35.elf) untuk memuat mod. Lewati unduhan ini kalau versi tersebut sudah tersedia di konsol.
 
@@ -20,9 +20,9 @@ Panduan ini mengasumsikan PS5 sudah bisa menjalankan VIModLoader. Cadangkan DLL 
 ## 2. Terjemahkan lewat HP Android
 
 1. Buka **File Saya → Unduhan**. Ekstrak ZIP Homestead. Cari file `homestead.dll` dan folder `Homestead` di hasil ekstrak.
-2. Pasang APK Homestead ID v4 di HP lalu buka. **Kalau langsung masuk ke daftar file, itu normal.**
-3. Pilih `homestead.dll` asli versi 0.5.3, sekitar 40,45 MB. DLL hasil terjemahan v1–v3 untuk versi yang sama juga bisa dipakai. Jangan pilih ZIP atau ELF.
-4. Tunggu tulisan **Homestead ID siap**. Catat lokasi yang ditampilkan. Biasanya hasil ada di `Download/Homestead-ID/homestead.dll`. Jika sudah ada hasil lama, nama folder baru bisa diakhiri angka.
+2. Pasang APK Homestead ID v4.1 di HP. Jika versi sebelumnya masih terpasang, pilih **Perbarui**. Buka aplikasi dan tekan **Pilih DLL** jika daftar file belum muncul.
+3. Pilih `homestead.dll` asli versi 0.5.3, sekitar 40,45 MB. DLL hasil terjemahan v1–v4 untuk versi yang sama juga bisa dipakai. Jangan pilih ZIP atau ELF.
+4. Tunggu progres 100% dan tulisan **Homestead ID siap**. Hasil baru disimpan di folder bernomor, misalnya `Download/Homestead-ID-1234567890/homestead.dll`. Gunakan lokasi yang tampil di layar.
 5. Gunakan DLL **hasil terbaru** untuk langkah berikutnya. File asli di HP tetap utuh.
 
 ## 3. Pindahkan ke PS5
@@ -65,6 +65,10 @@ GTAVI-MODS/
 
 ## Jika mengalami kendala
 
+- **Aplikasi tertutup saat memilih DLL** — buka lagi dan tekan **Pilih DLL**. Pilih file yang sudah disalin ke penyimpanan internal HP. Siapkan sekitar 100 MB ruang kosong untuk salinan sementara dan hasil akhir. Jika muncul pesan gagal, catat tahap dan pesannya.
+- **Sudah berhasil dengan v4** — tidak perlu mengulang. Hasil DLL v4.1 sama dengan v4. Pembaruan ini mengurangi penggunaan RAM saat memproses file dan menambahkan progres serta keterangan kesalahan.
+
+
 - **APK menolak file** — ekstrak ulang ZIP standar 0.5.3 dan pilih DLL asli. Mengganti nama DLL dari versi lain tidak membuatnya cocok.
 - **Homestead tidak muncul di daftar** — periksa susunan folder. Hindari folder ganda seperti `GTAVI-MODS/GTAVI-MODS/` dan periksa apakah file berubah nama menjadi `homestead (1).dll`.
 - **Menu tidak terbuka** — coba saat berjalan kaki di luar misi. Sejak Homestead 0.4.0, pintasan di Settings GTA sudah dihapus. Gunakan kombinasi tombol di langkah 4.
@@ -73,7 +77,7 @@ GTAVI-MODS/
 
 ## Pengujian dan kredit
 
-Kamus memuat 2.042 entri. Aplikasi menggunakan slot kamus Prancis untuk menampilkan terjemahan saat bahasa game Inggris. Hasil pengolahan file sudah diuji secara lokal. Tampilan di PS5, posisi kredit, dan dukungan emoji bendera belum terverifikasi.
+Kamus memuat 2.042 entri. Aplikasi menggunakan slot kamus Prancis untuk menampilkan terjemahan saat bahasa game Inggris. Pemrosesan file diuji secara lokal dengan batas heap Java 12 MB. Angka ini untuk uji pemrosesan saja. Aplikasi v4.1 belum diuji langsung di HP. Tampilan di PS5, posisi kredit, dan dukungan emoji bendera belum terverifikasi.
 
 - [Homestead 0.5.3](https://git.gtahub.st/seven/homestead/releases/tag/v0.5.3) oleh **svnvs**
 - [VIModLoader dan panduan tombol](https://github.com/flashierpeak/VIModLoader#buttons) oleh **flashierpeak**
