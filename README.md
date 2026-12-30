@@ -1,26 +1,82 @@
 # Homestead ID PS5 🇮🇩
 
-**Terjemahan Indonesia oleh amarig · Aplikasi Android v4.0 · Versi uji**
+**Terjemahan Indonesia oleh amarig** · APK v4 · Android 10 ke atas · Versi uji
 
-[Unduh Homestead ID v4 untuk Android](./Homestead-ID-v4.apk) · [Periksa SHA-256](./SHA256SUMS.txt)
+[**Unduh APK Homestead ID v4**](https://raw.githubusercontent.com/amarigan/Homestead-ID-PS5/main/Homestead-ID-v4.apk) · [Checksum APK](./SHA256SUMS.txt)
 
-Aplikasi ini membuat salinan lokal DLL Homestead 0.5.3 dengan kamus 2.042 entri. Bahasa GTA VI tetap Inggris. Terjemahan ini hanya untuk menu Homestead. Aplikasi bekerja tanpa internet dan tidak memerlukan Termux.
+Aplikasi ini menerjemahkan menu **Homestead 0.5.3** untuk GTA VI di PS5. Prosesnya berjalan di HP tanpa internet dan tanpa Termux. Teks cerita dan subtitle GTA VI tidak berubah.
 
-## Cara pakai
+**Sudah pakai Homestead 0.5.3?** Langsung ke [langkah 2](#langkah-2). Kalau folder `Homestead` sudah lengkap, cukup ganti satu file `homestead.dll`.
 
-1. Gunakan HP Android 10 atau lebih baru. Unduh [Homestead 0.5.3 dari pembuatnya](https://git.gtahub.st/seven/homestead/releases/tag/v0.5.3) dan ekstrak paket standar Homestead-0.5.3.zip.
-2. Simpan cadangan homestead.dll asli dan data simpanan sebelum mencoba.
-3. Pasang APK, buka Homestead ID lalu pilih homestead.dll. Jika sudah menggunakan terjemahan v3, DLL hasil v3 juga bisa dipilih.
-4. Tunggu pesan **Homestead ID siap**. Lihat lokasi hasil di layar, biasanya Download/Homestead-ID/homestead.dll.
-5. Tutup game sebelum mengganti file. Untuk [VIModLoader](https://github.com/flashierpeak/VIModLoader), gunakan hasilnya di /data/GTAVI-MODS/homestead.dll. Pertahankan folder Homestead dari paket asli. Jangan menyimpan dua DLL Homestead di folder mod.
-6. Gunakan bahasa Inggris di game. Saat berjalan kaki dalam jelajah bebas, tahan touchpad lalu tekan Options. Buka ikon roda gigi untuk melihat kredit.
+## 1. Siapkan tiga file
 
-Untuk kembali ke versi semula, tutup game dan pasang kembali DLL asli dari cadangan.
+- **Di HP** — [Homestead ID v4.apk](https://raw.githubusercontent.com/amarigan/Homestead-ID-PS5/main/Homestead-ID-v4.apk) untuk menerjemahkan DLL.
+- **Mod asli** — [Homestead-0.5.3.zip](https://git.gtahub.st/seven/homestead/releases/download/v0.5.3/Homestead-0.5.3.zip). Pilih ZIP standar versi 0.5.3. Versi lain, paket Pengvin, dan installer PC tidak cocok dengan APK ini.
+- **Di PS5** — [VIModLoader beta 0.35.elf](https://raw.githubusercontent.com/flashierpeak/VIModLoader/main/release/VImodloader-beta-0.35.elf) untuk memuat mod. Lewati unduhan ini kalau versi tersebut sudah tersedia di konsol.
 
-## Status pengujian
+Panduan ini mengasumsikan PS5 sudah bisa menjalankan VIModLoader. Cadangkan DLL asli dan data simpanan sebelum mencoba. Simpan cadangan di luar folder mod aktif.
 
-Keluaran telah diperiksa secara lokal. Tampilan, dukungan emoji bendera serta posisi kredit di PS5 belum terverifikasi. Entri Pengaturan memuat kredit 🇮🇩 by amarig. Slot kamus Prancis digunakan untuk terjemahan Indonesia.
+<a id="langkah-2"></a>
+## 2. Terjemahkan lewat HP Android
 
-## Kredit
+1. Buka **File Saya → Unduhan**. Ekstrak ZIP Homestead. Cari file `homestead.dll` dan folder `Homestead` di hasil ekstrak.
+2. Pasang APK Homestead ID v4 di HP lalu buka. **Kalau langsung masuk ke daftar file, itu normal.**
+3. Pilih `homestead.dll` asli versi 0.5.3, sekitar 40,45 MB. DLL hasil terjemahan v1–v3 untuk versi yang sama juga bisa dipakai. Jangan pilih ZIP atau ELF.
+4. Tunggu tulisan **Homestead ID siap**. Catat lokasi yang ditampilkan. Biasanya hasil ada di `Download/Homestead-ID/homestead.dll`. Jika sudah ada hasil lama, nama folder baru bisa diakhiri angka.
+5. Gunakan DLL **hasil terbaru** untuk langkah berikutnya. File asli di HP tetap utuh.
 
-Homestead dibuat oleh **svnvs**. Proyek terjemahan ini independen. Paket ini tidak menyertakan DLL, aset asli Homestead, atau file game. Unduh mod asli langsung dari pembuatnya. Jangan bagikan ulang DLL hasil perubahan tanpa izin tertulis dari pemiliknya. [Lisensi Homestead](https://git.gtahub.st/seven/homestead/src/tag/v0.5.3/LICENSE.md).
+## 3. Pindahkan ke PS5
+
+Tutup GTA VI sepenuhnya. Pilih **satu** cara sesuai tempat mod dipasang. Hindari memasang dua salinan Homestead sekaligus di USB dan penyimpanan internal.
+
+### A. Pakai flashdisk
+
+1. Sambungkan flashdisk yang sudah terbaca PS5 ke HP lewat OTG atau ke komputer.
+2. Di bagian paling luar flashdisk, buat atau buka folder `GTAVI-MODS`.
+3. Untuk pemasangan pertama, salin folder `Homestead` beserta seluruh isinya dari ZIP yang sudah diekstrak. Kalau sudah ada versi 0.5.3, biarkan folder itu.
+4. Salin `homestead.dll` hasil APK ke `GTAVI-MODS`. Pilih **Ganti** jika diminta dan pastikan namanya tetap `homestead.dll`.
+5. Tunggu penyalinan selesai, keluarkan flashdisk dengan aman, lalu colok ke PS5. Biarkan terpasang selama mod digunakan.
+
+### B. Pakai FTP dari HP
+
+1. Hubungkan HP dan PS5 ke jaringan rumah yang sama. PS5 boleh memakai kabel LAN.
+2. Jalankan server FTP yang biasa dipakai di PS5. Catat alamat IP dan port yang tampil di layar konsol.
+3. Di aplikasi FTP HP, buat koneksi **FTP** dengan IP dan port tadi. Ikuti pengaturan masuk server PS5.
+4. Di sisi PS5, buka atau buat `/data/GTAVI-MODS/`.
+5. Untuk pemasangan pertama, unggah seluruh folder `Homestead` dari hasil ekstrak. Ada ribuan file kecil, jadi tunggu antrean selesai.
+6. Unggah `homestead.dll` hasil APK ke `/data/GTAVI-MODS/`. Ganti DLL lama jika ada. Pastikan tidak ada transfer gagal lalu putuskan FTP.
+
+**Cek susunan akhir** untuk kedua cara. DLL dan folder Homestead harus sejajar.
+
+```text
+GTAVI-MODS/
+├── homestead.dll
+└── Homestead/
+    └── seluruh isi folder asli
+```
+
+## 4. Buka Homestead di dalam game
+
+1. Saat GTA VI masih tertutup, jalankan VIModLoader lewat pemuat ELF di PS5. Jika sudah aktif, buka halaman VIModLoader dari tab **Media**. Pintasan Media hanya berfungsi selama loader aktif.
+2. Pastikan **Homestead** muncul dengan status **On**. Jika **Off**, pilih **Turn on**.
+3. Buka GTA VI dengan bahasa game **English**, lalu masuk Story Mode. Tidak perlu mengganti bahasa PS5 ke Prancis.
+4. Saat bebas menjelajah, turun dari kendaraan. **Tekan touchpad sampai berbunyi klik, tahan, lalu tekan Options.** Menyentuh permukaannya saja tidak cukup.
+5. Cari **Properti**, **Kendaraan**, atau **Pengaturan**. Kredit 🇮🇩 by amarig ada pada teks judul Pengaturan.
+
+## Jika mengalami kendala
+
+- **APK menolak file** — ekstrak ulang ZIP standar 0.5.3 dan pilih DLL asli. Mengganti nama DLL dari versi lain tidak membuatnya cocok.
+- **Homestead tidak muncul di daftar** — periksa susunan folder. Hindari folder ganda seperti `GTAVI-MODS/GTAVI-MODS/` dan periksa apakah file berubah nama menjadi `homestead (1).dll`.
+- **Menu tidak terbuka** — coba saat berjalan kaki di luar misi. Sejak Homestead 0.4.0, pintasan di Settings GTA sudah dihapus. Gunakan kombinasi tombol di langkah 4.
+- **Menu masih Inggris** — tutup game, periksa lokasi hasil terbaru di HP, lalu pastikan DLL itu yang dipasang di lokasi mod aktif. Periksa juga bahasa game dan status **On**.
+- **Ingin kembali ke versi asli** — tutup game dan ganti DLL terjemahan dengan cadangan `homestead.dll` asli. Biarkan folder Homestead dan data simpanan tetap di tempatnya.
+
+## Pengujian dan kredit
+
+Kamus memuat 2.042 entri. Aplikasi menggunakan slot kamus Prancis untuk menampilkan terjemahan saat bahasa game Inggris. Hasil pengolahan file sudah diuji secara lokal. Tampilan di PS5, posisi kredit, dan dukungan emoji bendera belum terverifikasi.
+
+- [Homestead 0.5.3](https://git.gtahub.st/seven/homestead/releases/tag/v0.5.3) oleh **svnvs**
+- [VIModLoader dan panduan tombol](https://github.com/flashierpeak/VIModLoader#buttons) oleh **flashierpeak**
+- Terjemahan Indonesia dan APK oleh **amarig**
+
+Proyek terjemahan ini independen. Repositori hanya menyediakan APK penerjemah, panduan, dan checksum. Unduh mod asli dari pembuatnya. Jangan membagikan DLL asli atau hasil modifikasi tanpa izin tertulis sesuai [lisensi Homestead](https://git.gtahub.st/seven/homestead/src/tag/v0.5.3/LICENSE.md).
